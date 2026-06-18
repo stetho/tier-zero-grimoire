@@ -172,6 +172,10 @@ venv.bak/
 .dmypy.json
 dmypy.json
 
+.cursor/
+.DS_Store
+
+
 # Pyre type checker
 .pyre/
 

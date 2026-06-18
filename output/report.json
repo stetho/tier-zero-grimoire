@@ -1,0 +1,37 @@
+{
+  "generated_at": "2026-06-18T10:38:12.732332+00:00",
+  "summary": {
+    "tickets_ingested": 25,
+    "tickets_resolved": 25,
+    "tickets_unresolved": 0,
+    "kb_articles_ingested": 4,
+    "qa_pairs_extracted": 60,
+    "knowledge_gaps_found": 0,
+    "categories_covered": [
+      "Access Management",
+      "Account Management",
+      "Collaboration Tools",
+      "Email",
+      "Hardware",
+      "Network Access",
+      "Onboarding",
+      "Printing",
+      "Software"
+    ]
+  },
+  "qa_by_category": {
+    "Access Management": 2,
+    "Account Management": 22,
+    "Collaboration Tools": 1,
+    "Email": 5,
+    "Hardware": 5,
+    "Network Access": 20,
+    "Onboarding": 1,
+    "Printing": 1,
+    "Software": 3
+  },
+  "warnings": [
+    "Could not extract Q&A from KB article: email-troubleshooting.md",
+    "Could not extract Q&A from KB article: hardware-troubleshooting.md"
+  ]
+}

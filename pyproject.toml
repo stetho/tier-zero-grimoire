@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68", "setuptools-scm"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tier-zero-grimoire"
+version = "0.1.0"
+description = "Convert IT support tickets and KB articles into a Tier 0 chatbot knowledge base"
+requires-python = ">=3.11"
+dependencies = [
+    "anthropic>=0.40.0",
+]
+
+[project.scripts]
+tier-zero-grimoire = "kb_forge.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
